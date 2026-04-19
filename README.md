@@ -4,7 +4,7 @@ Interactive web application that simulates and visualizes circular q-shift on a 
 
 ## 🔗 Live Deployment
 
-**Live URL:** [Deployed on Vercel](https://mesh-shift-visualizer.vercel.app) *(update after deployment)*
+**Live URL:** [Deployed on Vercel](https://pdc-mesh-circular-shift.vercel.app/)
 
 ## 📋 Features
 
